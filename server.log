@@ -1,0 +1,5 @@
+[2026-05-27 12:00:01] INFO  - Server started successfully on port 8080
+[2026-05-27 12:05:23] INFO  - Incoming request from IP 192.168.4.12
+[2026-05-27 12:10:14] ERROR - Failed to connect to external API gateway
+[2026-05-27 12:15:00] INFO  - Health check passed for core service
+[2026-05-27 12:22:45] ERROR - SSL handshake failed for client connection

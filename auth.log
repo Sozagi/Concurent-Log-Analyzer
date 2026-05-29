@@ -1,0 +1,4 @@
+[2026-05-27 12:01:15] INFO  - User admin logged in from session pool
+[2026-05-27 12:03:44] WARN  - Invalid password attempt for user: john_doe
+[2026-05-27 12:04:12] ERROR - Maximum login attempts exceeded for user: guest
+[2026-05-27 12:12:30] INFO  - Token refreshed successfully for user: admin
