@@ -1,0 +1,1 @@
+A high-performance Go CLI utility that analyzes multi-source server logs simultaneously using a concurrent worker pool architecture. Built with synchronized goroutines and channels to ensure a safe, race-condition-free data pipeline, it leverages buffered file scanners to process large-scale logs line-by-line with minimal memory overhead.
